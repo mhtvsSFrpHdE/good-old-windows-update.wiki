@@ -64,7 +64,7 @@ After install complete, basically the system will reboot so:
 There are Edge browser update task, disable them can reduce HDD usage during boot.  
 For an HDD, less total usage, less lag (ka le).
 
-The script will also replace Edge update with a dummy EXE file,  
+The script will also replace Edge update with a [dummy EXE](https://github.com/mhtvsSFrpHdE/good-old-windows-update/wiki/TinyPE) file,  
 because even the update task is disabled, Windows still run edge updater on boot.  
 This action has no backup, so you need to reinstall Edge to get the original updater back.  
 Or do backup manually before run.
