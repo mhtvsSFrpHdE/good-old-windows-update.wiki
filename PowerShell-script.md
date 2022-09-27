@@ -38,13 +38,13 @@ Please run again
 > .\All_Disable.ps1    // <- Run again
 ```
 
-### Wu_Enable.ps1
+## Wu_Enable.ps1
 
 Enable and start Windows update service, change to manually, then request start.  
 However, the Windows update task will not get a restore,  
 you need to go `Task Scheduler` manually if necessary.
 
-### Wu_RunOnce.ps1
+## Wu_RunOnce.ps1
 
 The one use rather complex control flow to update Windows once.
 
@@ -59,7 +59,7 @@ After install complete, basically the system will reboot so:
 - After login, wait 5 minutes to complete update
 - In the run once task, disable Windows Update service
 
-### Eu_Disable.ps1
+## Eu_Disable.ps1
 
 There are Edge browser update task, disable them can reduce HDD usage during boot.  
 For an HDD, less total usage, less lag (ka le).
