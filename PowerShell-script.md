@@ -9,6 +9,9 @@ go `File\Open Windows PowerShell\Open Windows PowerShell as administrator`
 To run a script, first do `Set-ExecutionPolicy Unrestricted` to allow ps1 to run.  
 See Microsoft [about_Execution_Policies](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_execution_policies?view=powershell-7.2) for more details.
 
+Windows Update scripts depends on PSWindowsUpdate, so  
+`Install-Module PSWindowsUpdate`.
+
 After allow, use `.\<script name>.ps1` to actually run a script.  
 Use Tab key to autocomplete script name.
 
