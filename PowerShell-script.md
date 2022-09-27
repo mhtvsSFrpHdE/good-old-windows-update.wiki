@@ -18,8 +18,8 @@ You can always use notepad to open `.ps1` file to view what actually being modif
 
 The `Editor's Choice` one.  
 Execute the following script at once, be sure to read correspond document before run:
-- . .\WuTask_Disable.ps1
-- . .\Eu_Disable.ps1
+- [WuTask_Disable.ps1](https://github.com/mhtvsSFrpHdE/good-old-windows-update/wiki/PowerShell-script#wu_disableps1)
+- [Eu_Disable.ps1](https://github.com/mhtvsSFrpHdE/good-old-windows-update/wiki/PowerShell-script#eu_disableps1)
 
 ## Wu_Disable.ps1
 
