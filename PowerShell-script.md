@@ -62,6 +62,9 @@ After install complete, basically the system will reboot so:
 - After login, wait 5 minutes to complete update
 - In the run once task, disable Windows Update service
 
+Notice: the disable Windows Update will not run if reboot finally not happen.  
+In case just reboot manually. The script has no check on update result.
+
 ## Eu_Disable.ps1
 
 There are Edge browser update task, disable them can reduce HDD usage during boot.  
