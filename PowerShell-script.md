@@ -7,6 +7,7 @@ You can open file explorer and navigate to script folder,
 go `File\Open Windows PowerShell\Open Windows PowerShell as administrator`
 
 To run a script, first do `Set-ExecutionPolicy Unrestricted` to allow ps1 to run.  
+The command should run twice, one for Admin and one for user.  
 See Microsoft [about_Execution_Policies](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_execution_policies?view=powershell-7.2) for more details.
 
 Windows Update scripts depends on PSWindowsUpdate, so  
